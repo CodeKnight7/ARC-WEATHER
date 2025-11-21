@@ -1,0 +1,223 @@
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    outline: none;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #1c76ad;
+    font-family: 'Poppins', sans-serif;
+    overflow: hidden;
+}
+
+.container {
+    position: relative;
+    width: 420px;
+    background: #fff;
+    padding: 30px 35px;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    transition: all 0.6s ease;
+}
+
+.welcome-message {
+    text-align: center;
+    font-size: 24px;
+    font-weight: 600;
+    color: #06283D;
+    margin-bottom: 20px;
+    opacity: 0;
+    animation: fadeIn 0.5s forwards;
+    animation-delay: 0.5s;
+}
+
+.search-box {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.search-box input {
+    color: #06283D;
+    width: 75%;
+    font-size: 20px;
+    font-weight: 500;
+    padding: 12px 15px;
+    border-radius: 8px;
+    border: 2px solid #dff6ff;
+    transition: all 0.3s ease;
+}
+
+.search-box input::placeholder {
+    font-size: 18px;
+    color: #a9a9a9;
+}
+
+.search-box input:focus {
+    border-color: #06283D;
+    box-shadow: 0 0 8px rgba(6, 40, 61, 0.4);
+}
+
+.search-box button {
+    cursor: pointer;
+    width: 50px;
+    height: 50px;
+    color: #06283D;
+    background: #dff6ff;
+    border-radius: 50%;
+    font-size: 24px;
+    transition: all 0.4s ease;
+}
+
+.search-box button:hover {
+    color: #fff;
+    background: #06283D;
+    transform: scale(1.1);
+}
+
+.weather-box {
+    text-align: center;
+    margin-top: 20px;
+    opacity: 0;
+    transform: scale(0.9);
+    animation: fadeInUp 0.7s forwards;
+    padding: 20px; 
+    border-radius: 10px; 
+    background: #f0f8ff; 
+    height: 300px; /* Set a fixed height for the box */
+    overflow-y: auto; /* Enable vertical scrolling */
+}
+
+.weather-box img {
+    width: 50%; 
+    margin-top: 10px;
+}
+
+.weather-box .temperature {
+    color: #06283D;
+    font-size: 4rem;
+    font-weight: 800;
+    margin-top: 20px;
+}
+
+.weather-box .description {
+    color: #06283D;
+    font-size: 20px;
+    font-weight: 500;
+    margin-top: 10px;
+}
+
+.weather-details {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    opacity: 0;
+    transform: scale(0.9);
+    padding: 10px; /* Add padding to create space within the box */
+    background: #dff6ff; /* Match the background with the details */
+    border-radius: 10px; /* Optional for rounded corners */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.weather-details .humidity,
+.weather-details .wind {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    width: 45%;
+    margin: 0 5px; 
+}
+
+.weather-details .humidity i,
+.weather-details .wind i {
+    color: #06283D;
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.weather-details span {
+    color: #06283D;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.weather-details p {
+    color: #06283D;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.not-found {
+    text-align: center;
+    margin-top: 40px;
+    scale: 0;
+    opacity: 0;
+    display: none;
+}
+
+.not-found img {
+    width: 70%;
+    margin-bottom: 20px;
+}
+
+.not-found p {
+    color: #06283D;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.fadeIn {
+    animation: fadeIn 0.5s forwards;
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.developer-tag {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    font-size: 14px;
+    color: #fff;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 6px 12px;
+    border-radius: 8px;
+    animation: fadeInLeft 0.8s ease forwards;
+}
+
+@keyframes fadeInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
